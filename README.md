@@ -1,0 +1,3 @@
+Isto é um resumo da minha experiência da semana 3 dos exercícios 1 a 6 do code.org.
+
+Eu gostei da experiência sendo a mesma não muito desafiadora mas extremamente interativa com o usuário, era interessante poder sair da bolha convencional de programação e acompanhar o projeto criando vida em tempo real, sendo animado e dando cor a programação de maneira rápida e prática, isso me incentivou a continuar me desafiando e terminando as atividades propostas.
